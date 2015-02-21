@@ -1,62 +1,7 @@
-1st connection
-```
-Request
-{
- 'message' : 'connectToServer'
-}
-Response
-{
- 'message' : 'rooms',
- 'rooms' : [room_id, author_id, actual_players, max_players]
-}
-```
-Join room
-```
-Request
-{
- 'message' : 'connectToRoom',
- 'data' : {
-   'room_id' : room_id,
-   'name' : name
- }
-}
+About
+-----
 
-Response (cyclic)
-{
- 'message': 'roomUpdate'
- 'players': [],
- 'game' : game_name
-}
-```
-Exit room
-```
-Request
-{
- 'message' : 'exitRoom',
- 'data': {
-    'room_id' : room_id,
-    'name' : name
-  }
-}
+This is a homepage of application created on Siemiensathon.
 
-```
-
-Select game
-```
-Request
-{
-  'message' : 'selectGame'
-  'data': {
-     'room_id' : room_id,
-     'player_id' : player_id
-   } 
-}
-
-```
-Ready
-```
-Request
-{
-  'message' : 'ready'
-}
-```
+It is an implementation of a flexible game server, which allows
+easy and dynamic game adding. 
