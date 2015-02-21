@@ -10,7 +10,7 @@ Response
  'rooms' : [room_id, author_id, actual_players, max_players]
 }
 ```
-Join to room
+Join room
 ```
 Request
 {
