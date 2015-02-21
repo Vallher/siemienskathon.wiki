@@ -16,6 +16,23 @@ Existing rooms
 ```
 {
  'message' : 'rooms',
- 'rooms' : [game_id, author_id, actual_players, max_players]
+ 'rooms' : [room_id, author_id, actual_players, max_players]
 }
+
+roomUpdate
+---
+{
+ 'message': 'roomUpdate'
+ 'players': []
+}
+
+select game
+---
+{
+  'message' : 'selectGame'
+  'room_id' : room_id,
+  'player_id' : player_id 
+}
+
+
 ```
