@@ -1,8 +1,8 @@
 Connection
-----------
+==========
 
 Usage
-=====
+-----
 Object initialization:
 ```
 var connection = new Connection(game, server_address, server_port);
