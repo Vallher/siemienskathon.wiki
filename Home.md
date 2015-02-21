@@ -20,7 +20,7 @@ Existing rooms
 }
 
 roomUpdate
----
+```
 {
  'message': 'roomUpdate'
  'players': []
