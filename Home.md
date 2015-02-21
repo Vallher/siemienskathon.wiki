@@ -12,8 +12,7 @@ Join to room
  'name' : name
 }
 
-Json samples:
-
+Existing rooms
 {
  'message' : 'rooms',
  'rooms' : [game_id, author_id, actual_players, max_players]
