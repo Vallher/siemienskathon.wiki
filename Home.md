@@ -25,6 +25,16 @@ Response (cyclic)
  'game' : game_name
 }
 ```
+Exit room
+```
+Request
+{
+ 'message' : 'exitRoom',
+ 'room_id' : room_id,
+ 'name' : name
+}
+
+```
 
 select game
 ```
