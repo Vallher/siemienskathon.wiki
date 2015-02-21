@@ -12,32 +12,27 @@ Response
 ```
 Join to room
 ```
+Request
 {
  'message' : 'connectToRoom',
  'room_id' : room_id,
  'name' : name
 }
-```
-Existing rooms
-```
-
-```
-
-roomUpdate
-```
+Response (cyclic)
 {
  'message': 'roomUpdate'
- 'players': []
+ 'players': [],
+ 'game' : game_name
 }
 ```
 
 select game
 ```
+Request
 {
   'message' : 'selectGame'
   'room_id' : room_id,
   'player_id' : player_id 
 }
-
 
 ```
