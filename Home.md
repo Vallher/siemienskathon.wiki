@@ -19,8 +19,8 @@ Request
    'room_id' : room_id,
    'name' : name
  }
-
 }
+
 Response (cyclic)
 {
  'message': 'roomUpdate'
@@ -36,7 +36,7 @@ Request
  'data': {
     'room_id' : room_id,
     'name' : name
- }
+  }
 }
 
 ```
@@ -49,7 +49,7 @@ Request
   'data': {
      'room_id' : room_id,
      'player_id' : player_id
-  } 
+   } 
 }
 
 ```
