@@ -1,9 +1,11 @@
 1st connection
+
 {
  'message' : 'connectToServer'
 }
 
-Join to game
+Join to room
+
 {
  'message' : 'connectToRoom',
  'room_id' : room_id,
