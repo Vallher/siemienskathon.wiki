@@ -36,7 +36,7 @@ Request
 
 ```
 
-select game
+Select game
 ```
 Request
 {
@@ -44,5 +44,12 @@ Request
   'room_id' : room_id,
   'player_id' : player_id 
 }
+```
 
+Ready
+```
+Request
+{
+  'message' : 'ready'
+}
 ```
