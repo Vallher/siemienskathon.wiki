@@ -1,7 +1,13 @@
 1st connection
 ```
+Request
 {
  'message' : 'connectToServer'
+}
+Response
+{
+ 'message' : 'rooms',
+ 'rooms' : [room_id, author_id, actual_players, max_players]
 }
 ```
 Join to room
@@ -14,10 +20,8 @@ Join to room
 ```
 Existing rooms
 ```
-{
- 'message' : 'rooms',
- 'rooms' : [room_id, author_id, actual_players, max_players]
-}
+
+```
 
 roomUpdate
 ```
@@ -25,9 +29,10 @@ roomUpdate
  'message': 'roomUpdate'
  'players': []
 }
+```
 
 select game
----
+```
 {
   'message' : 'selectGame'
   'room_id' : room_id,
