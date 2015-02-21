@@ -25,22 +25,14 @@ Throws exception if child class doesn't implement obligatory method.
 
 Subclassing
 -----------
+
+Function clone is implemented in GamePrototype.js 
+
 ```
-function clone (obj) {
-  if (!obj) return;
-  clone.prototype = obj;
-  return new clone();
-}
-
-var ParentClass = function() {
+var Game = function() {
     // something
 };
 
-
-var ChildClass = function() {
-    // something
-};
-
-ChildClass.prototype = clone(ParentClass.prototype);
+Game.prototype = clone(GamePrototype.prototype);
 ```
 
