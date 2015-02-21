@@ -15,8 +15,11 @@ Join room
 Request
 {
  'message' : 'connectToRoom',
- 'room_id' : room_id,
- 'name' : name
+ 'data' : {
+   'room_id' : room_id,
+   'name' : name
+ }
+
 }
 Response (cyclic)
 {
@@ -30,8 +33,10 @@ Exit room
 Request
 {
  'message' : 'exitRoom',
- 'room_id' : room_id,
- 'name' : name
+ 'data': {
+    'room_id' : room_id,
+    'name' : name
+ }
 }
 
 ```
@@ -41,11 +46,13 @@ Select game
 Request
 {
   'message' : 'selectGame'
-  'room_id' : room_id,
-  'player_id' : player_id 
+  'data': {
+     'room_id' : room_id,
+     'player_id' : player_id
+  } 
 }
-```
 
+```
 Ready
 ```
 Request
