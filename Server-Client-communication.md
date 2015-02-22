@@ -70,7 +70,7 @@ New room
 ```
 Request
 {
-  'message': 'new_room'
+  'message': 'newRoom'
   'data':{
     'player_id': id
    }
