@@ -26,7 +26,7 @@ Response (cyclic)
  'message': 'roomUpdate'
  'players': [],
  'game' : game_name,
- 'game_url' : game_url
+ 'game_url' : game_script
 }
 ```
 Exit room
