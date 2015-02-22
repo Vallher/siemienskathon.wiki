@@ -23,21 +23,38 @@ return object:
 ```
 Move weight
 ```
+Request
     var data = {
       action: "move",
       from: from,
       to: to,
       weight: weight
     }
+Response
+    var data = {
+      action: "move_accepted",
+      from: from,
+      to: to,
+      weight: weight
+    }
+ 
 ```
 Set proposition
 
 ```
+Request
     var data = {
       action: "proposition",
       from: from,
       to: to,
       weight: weight
+    }
+Response
+    var data = {
+      action: "proposition_accepted",
+      from: from,
+      to: to,
+      foreign_weight: weight
     }
 ```
 
