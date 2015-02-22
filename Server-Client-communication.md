@@ -14,7 +14,7 @@ Request
     data': {
          'player_id' : self.player.id
            }
-            }
+            
 {
  'message' : 'rooms',
  'data' : { 
