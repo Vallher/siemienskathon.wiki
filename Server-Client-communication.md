@@ -75,3 +75,19 @@ Request
 
 }
 ```
+
+Game List
+
+```
+Request
+{
+  'message' : 'gameList',
+}
+Response
+{
+  'message' : 'gameList',
+  'data' : {
+     game_list: game_list
+   }
+}
+```
