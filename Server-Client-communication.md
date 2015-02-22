@@ -7,7 +7,9 @@ Request
 Response
 {
  'message' : 'rooms',
- 'rooms' : [room_id, author_id, actual_players, max_players]
+ 'data' : { 
+   'rooms' : [room_id, author_id, actual_players, max_players]
+    }
 }
 ```
 Join room
