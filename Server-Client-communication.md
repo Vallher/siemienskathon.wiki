@@ -7,13 +7,22 @@ Request
          'player_name' : nick
      } 
 }
-Response
+
+
+2x Response
+  {'message': "connectSuccess",
+    data': {
+         'player_id' : self.player.id
+           }
+            }
 {
  'message' : 'rooms',
  'data' : { 
    'rooms' : [room_id, author_id, actual_players, max_players, room_name]
     }
 }
+
+
 ```
 Join room
 ```
