@@ -74,8 +74,10 @@ Request
   'data':{
     'player_id': id
    }
-
 }
+Response(Reaction)
+add new room to list
+send "rooms" update
 ```
 
 Game List
