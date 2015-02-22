@@ -21,19 +21,25 @@ return object:
     "playerData": playerData (description bottom v)
 }
 ```
+Move weight
+```
+    var data = {
+      action: "move",
+      from: from,
+      to: to,
+      weight: weight
+    }
+```
+Set proposition
 
-action: "moveValueToWeight"
-move value to weight
-need parameter object[weight] = (0|1)
-return this same with object[sucess] = True
-
-
-action: "moveValueFromWeight"
-similar to: action "moveValueToWeight"
-
-action: "setProposition"
-move value to proposition field
-required:
+```
+    var data = {
+      action: "proposition",
+      from: from,
+      to: to,
+      weight: weight
+    }
+```
 
 ```
 player
