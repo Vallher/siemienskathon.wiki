@@ -53,46 +53,47 @@ return: [{
 }, ..]
 ```
 
-Help on module Demo:
+Example game: Games/demo/game.py
 ```
-NAME
-    Demo
+#init game
+def __init__(self, Player players)
 
-CLASSES
-    Game.Game(builtins.object)
-        Demo
-    
-    class Demo(Game.Game)
-     |  Method resolution order:
-     |      Demo
-     |      Game.Game
-     |      builtins.object
-     |  
-     |  Methods defined here:
-     |  
-     |  __init__(self, players)
-     |  
-     |  destroy(self)
-     |  
-     |  start(self)
-     |  
-     |  ----------------------------------------------------------------------
-     |  Methods inherited from Game.Game:
-     |  
-     |  load(self)
-     |  
-     |  ----------------------------------------------------------------------
-     |  Static methods inherited from Game.Game:
-     |  
-     |  getGamesArray()
-     |  
-     |  ----------------------------------------------------------------------
-     |  Data descriptors inherited from Game.Game:
-     |  
-     |  __dict__
-     |      dictionary for instance variables (if defined)
-     |  
-     |  __weakref__
-     |      list of weak references to the object (if defined)
+def addPlayer(self, Player player)
+
+#description of data in other WikiPage
+def doAction(self, Dictionary data)
+
+#start game if all players are ready (checking no
+def start(self)
+
+#in this version is use as private, so if you want to change team numbers wait for new releases
+def prepareTeams(self, teamNumber = 2)
+
+#just prepare the players for game (random values)
+def preparePlayers(self)
+
+#move value to weight (weight is reference)
+def moveValueToWeight(self, Player player, value, list &weight)
+
+#move value from weight (weight is reference)
+def moveValueFromWeight(self, Player player, value, list &weight)
+
+#set proposition of exchange
+def setProposition(self, Player playerFrom, Player playerTo, value)
+
+#remove proposition of exchange
+def removeProposition(self, Player playerFrom, Player playerTo)
+
+#randomize values by super algorithm (summary is sum of values)
+def randomizeValues(self,summary)
+
+#check if game can be finished
+def checkWinStatement(self):
+
+#just get player from self.players by id
+def getPlayerById(self, id_):
+
+#get info of player to change mind
+def getPlayerUpdate(self, Player player):
 ```
 
