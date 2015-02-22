@@ -87,12 +87,12 @@ playerData (used javascript)
 
 ```
 {
-    "players": [{"name": player.nick, "id": player.id}, ...],
+    "players": [{"name": Player.nick, "id": Player.id}, ...],
     "values": values list,
     "weight1": values list,
     "weight2": values list,
-    "from": [{"id": p.id, "value": value}, ...],
-    "to": [{"id": p.id, "value": value}, ...]
+    "from": [{"id": Player.id, "value": value}, ...],
+    "to": [{"id": Player.id, "value": value}, ...]
 }
 ```
 
