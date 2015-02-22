@@ -24,9 +24,11 @@ Request
 Response (cyclic)
 {
  'message': 'roomUpdate'
- 'players': [],
- 'game' : game_name,
- 'game_script' : game_script
+ 'data' : {
+     'players': [],
+     'game' : game_name,
+     'game_script' : game_script
+  }
 }
 ```
 Exit room
