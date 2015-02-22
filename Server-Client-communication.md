@@ -91,7 +91,10 @@ Response
 {
   'message' : 'gameList',
   'data' : {
-    "game_list": [{"description": description, "version": version, "name": game_name, "author": author_name}]   
+    "game_list": [{"description": description,
+                   "version": version,
+                   "name": game_name,
+                   "author": author_name}]   
      }
 }
 ```
