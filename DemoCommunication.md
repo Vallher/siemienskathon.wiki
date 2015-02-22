@@ -66,7 +66,14 @@ Remove Proposition
       weight: weight
     }
 ```
+When game ends
 
+```
+     var data = {
+      action: "end",
+      status: "wind"/"lose"
+    }
+```
 ---
 response codes:
 
