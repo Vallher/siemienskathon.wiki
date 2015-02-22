@@ -63,3 +63,13 @@ Request
   'message' : 'ready'
 }
 ```
+
+New room
+```
+Request
+{
+  'message': 'new_game',
+
+
+}
+```
