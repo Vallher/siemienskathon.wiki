@@ -57,19 +57,14 @@ Response
       foreign_weight: weight
     }
 ```
-
+Remove Proposition
 ```
-player
-playerTo
-value
-```
-
-action: "removeProposition"
-required:
-
-```
-player
-playerTo
+     var data = {
+      action: "remove_proposition",
+      from: from,
+      to: to,
+      weight: weight
+    }
 ```
 
 ---
