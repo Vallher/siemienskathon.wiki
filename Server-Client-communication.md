@@ -72,7 +72,8 @@ Request
 {
   'message': 'newRoom'
   'data':{
-    'player_id': id
+    'player_id': id,
+    'room_name': room_name
    }
 }
 Response(Reaction)
