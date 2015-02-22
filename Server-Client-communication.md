@@ -8,7 +8,7 @@ Response
 {
  'message' : 'rooms',
  'data' : { 
-   'rooms' : [room_id, author_id, actual_players, max_players]
+   'rooms' : [room_id, author_id, actual_players, max_players, room_name]
     }
 }
 ```
