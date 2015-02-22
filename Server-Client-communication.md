@@ -68,8 +68,10 @@ New room
 ```
 Request
 {
-  'message': 'new_game',
-
+  'message': 'new_game
+  'data':{
+    'player_id': id
+   }
 
 }
 ```
