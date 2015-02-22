@@ -2,7 +2,10 @@
 ```
 Request
 {
- 'message' : 'connectToServer'
+ 'message' : 'connectToServer',
+ 'data' : {
+         'player_name' : nick
+     } 
 }
 Response
 {
