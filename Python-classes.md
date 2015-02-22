@@ -31,39 +31,26 @@ CLASSES
      |      list of weak references to the object (if defined)
 ```
 
-Help on module Game:
+class Game
 ```
-NAME
-    Game
+#initialize game
+def __init__(self):
 
-CLASSES
-    builtins.object
-        Game
-    
-    class Game(builtins.object)
-     |  Methods defined here:
-     |  
-     |  __init__(self)
-     |  
-     |  destroy(self)
-     |  
-     |  load(self)
-     |  
-     |  start(self)
-     |  
-     |  ----------------------------------------------------------------------
-     |  Static methods defined here:
-     |  
-     |  getGamesArray()
-     |  
-     |  ----------------------------------------------------------------------
-     |  Data descriptors defined here:
-     |  
-     |  __dict__
-     |      dictionary for instance variables (if defined)
-     |  
-     |  __weakref__
-     |      list of weak references to the object (if defined)
+#start game
+def start(self)
+
+#destroy game (unused)
+def destroy(self)
+
+#load game data from json
+def load(self)
+
+#get array of games from directory /Games/
+@staticmethod
+def getGamesArray()
+return: [{
+  data from /Games/<game_name>/game.json
+}, ..]
 ```
 
 Help on module Demo:
