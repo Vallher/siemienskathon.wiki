@@ -74,7 +74,10 @@ Ready
 ```
 Request
 {
-  'message' : 'ready'
+  'message' : 'ready',
+   'data': {
+     'player_id' : player_id
+    }
 }
 ```
 
