@@ -76,7 +76,8 @@ Request
 {
   'message' : 'ready',
    'data': {
-     'player_id' : player_id
+     'player_id' : player_id,
+     'room_id' : room_id
     }
 }
 ```
