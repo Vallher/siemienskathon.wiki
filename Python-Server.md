@@ -1,6 +1,6 @@
 #Handlers
 
-* Connection Handler
+* [[Connection Handler|https://github.com/Vallher/siemienskathon/wiki/Python-Server#connectionhandler]]
 * Server Handler
 * Client Handler
 * Room Handler
