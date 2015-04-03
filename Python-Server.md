@@ -5,7 +5,7 @@
 * Client Handler
 * Room Handler
 
-##[[ConnectionHandler|https://github.com/Vallher/siemienskathon/blob/master/server/run_server.py]]Connection Handler
+##[[ConnectionHandler|https://github.com/Vallher/siemienskathon/blob/master/server/run_server.py]]
 Main role of this handler is make first analyze of request and send it to specific Handler.
     
 
