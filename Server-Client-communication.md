@@ -49,8 +49,6 @@ add new room to list
 send "rooms" update
 
 
-NOT WORK LINE: D
-________________________________________________________
 ```
 Join room
 ```
