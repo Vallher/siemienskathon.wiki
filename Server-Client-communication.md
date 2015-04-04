@@ -1,11 +1,13 @@
 1st connection
 ```
 Request
-{
- 'message' : 'connectToServer',
- 'data' : {
-         'player_name' : nick
-     } 
+{'message' : "clientModule",
+  data : {
+           'message' : 'connectToServer',
+           'data' : {
+                     'player_name' : nick
+                     } 
+          }
 }
 
 
