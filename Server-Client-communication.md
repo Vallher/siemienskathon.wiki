@@ -44,10 +44,10 @@ Request
     'room_name': room_name
          }
 }
+
 Response(Reaction)
 add new room to list
 send "rooms" update
-
 
 ```
 Join room
