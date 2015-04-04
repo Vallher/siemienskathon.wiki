@@ -33,6 +33,21 @@ Response:
     }
 }
 
+New room
+```
+Request
+{
+'message': 'serverModule',
+'data': {
+  'message': 'newRoom'
+  'data':{
+    'room_name': room_name
+         }
+}
+Response(Reaction)
+add new room to list
+send "rooms" update
+
 
 NOT WORK LINE: D
 ________________________________________________________
@@ -95,18 +110,7 @@ Request
 }
 ```
 
-New room
-```
-Request
-{
-  'message': 'newRoom'
-  'data':{
-    'room_name': room_name
-   }
-}
-Response(Reaction)
-add new room to list
-send "rooms" update
+
 ```
 
 Game List
