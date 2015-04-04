@@ -42,7 +42,7 @@ Request
 {
 'message': 'serverModule',
 'data': {
-  'message': 'newRoom',
+  'message': 'createNewRoom',
   'data':{
     'room_name': room_name,
     'creator_id': creator_id,
