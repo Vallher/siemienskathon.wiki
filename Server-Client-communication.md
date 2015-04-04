@@ -9,8 +9,6 @@ Request
                      } 
           }
 }
-
-
  Response:
   {'message': "connectSuccess",
     'data': {
@@ -19,7 +17,14 @@ Request
  }           
 
 
-Request: TODO
+Request:
+{'message' : 'serverModule',
+ 'data' : {
+           'message' : 'getRoomsList',
+           'data' : {} 
+          }
+}
+
 Response:
 {
  'message' : 'rooms',
