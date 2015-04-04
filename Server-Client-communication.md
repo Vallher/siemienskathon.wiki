@@ -33,8 +33,11 @@ Response:
     }
 }
 
+
+```
 New room
 ```
+
 Request
 {
 'message': 'serverModule',
