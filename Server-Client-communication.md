@@ -44,7 +44,8 @@ Request
 'data': {
   'message': 'newRoom',
   'data':{
-    'room_name': room_name
+    'room_name': room_name,
+    'creator_id': creator_id,
          }
 }
 
