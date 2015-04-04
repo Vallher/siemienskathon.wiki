@@ -42,7 +42,7 @@ Request
 {
 'message': 'serverModule',
 'data': {
-  'message': 'newRoom'
+  'message': 'newRoom',
   'data':{
     'room_name': room_name
          }
