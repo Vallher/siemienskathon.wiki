@@ -1,22 +1,26 @@
 1st connection
 ```
 Request
-{'message' : 'clientModule',
+{'message' : 'serverModule',
  'data' : {
            'message' : 'connectToServer',
            'data' : {
-                     'player_name' : nick
+                     'player_name' : 'test_nick'
                      } 
           }
 }
 
 
-2x Response
+ Response:
   {'message': "connectSuccess",
-    data': {
+    'data': {
          'player_id' : self.player.id
        }
-            
+ }           
+
+
+Request: TODO
+Response:
 {
  'message' : 'rooms',
  'data' : { 
